@@ -1,0 +1,9 @@
+{
+  "name": "inventaris-barang",
+  "version": "1.0.0",
+  "description": "Sistem Informasi Inventaris Barang berbasis web",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

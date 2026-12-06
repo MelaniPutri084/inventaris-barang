@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistem Inventaris Barang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>📦 Inventaris Barang</h2>
+    <p>Sistem Informasi Pengelolaan Data Barang</p>
+</header>
+
+<div class="container">
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Jenis Barang</h3>
+            <h1 id="totalBarang">0</h1>
+        </div>
+        <div class="card">
+            <h3>Total Stok Barang</h3>
+            <h1 id="totalStok">0</h1>
+        </div>
+        <div class="card">
+            <h3>Stok Menipis / Habis</h3>
+            <h1 id="stokMenipis">0</h1>
+        </div>
+    </div>
+
+    <div class="panel">
+        <h3 id="judulForm">Tambah Data Barang</h3>
+
+        <form id="formBarang">
+            <div class="form-grid">
+                <input type="text" id="nama" placeholder="Nama barang" required>
+                <input type="text" id="kode" placeholder="Kode barang" required>
+
+                <select id="kategori" required>
+                    <option value="">Pilih kategori</option>
+                    <option>Elektronik</option>
+                    <option>Peralatan Kantor</option>
+                    <option>Furniture</option>
+                    <option>Peralatan Lainnya</option>
+                </select>
+
+                <input type="number" id="jumlah" placeholder="Jumlah stok" min="0" max="1000000" step="1" required>
+                <input type="text" id="lokasi" placeholder="Lokasi barang" required>
+            </div>
+
+            <button type="submit" id="tombolSimpan">+ Simpan Barang</button>
+            <button type="button" class="cancel" id="tombolBatal" style="display:none">Batal</button>
+        </form>
+    </div>
+
+    <div class="panel">
+        <h3>Daftar Inventaris Barang</h3>
+
+        <input class="search" type="text" id="pencarian"
+            placeholder="Cari nama atau kode barang...">
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Kode</th>
+                        <th>Nama Barang</th>
+                        <th>Kategori</th>
+                        <th>Stok</th>
+                        <th>Lokasi</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelBarang"></tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script src="logic.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
