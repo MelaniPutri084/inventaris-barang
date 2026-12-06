@@ -24,3 +24,6 @@ Membutuhkan Node.js 20 atau lebih baru.
 `push` / `pull request` → cek sintaks → unit test (Node 20 & 22) → (hanya push ke `main`) deploy ke GitHub Pages.
 
 Aktifkan Pages di **Settings → Pages → Source: GitHub Actions**.
+
+## Aplikasi Online
+https://melaniputri084.github.io/inventaris-barang/
